@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Personal payment transfer details and contact links for MD Muzahidul Islam (Muzahid_Root). No login, passwords, or payments are processed on this page.">
+<meta name="author" content="MD Muzahidul Islam">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MD Muzahidul Islam — Payment &amp; Contact Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --bg-base: #07080f;
+        --bg-elevated: rgba(255, 255, 255, 0.035);
+        --bg-elevated-hover: rgba(255, 255, 255, 0.068);
+        --bg-panel: rgba(14, 17, 28, 0.92);
+        --bg-inset: rgba(0, 0, 0, 0.34);
+        --border-subtle: rgba(255, 255, 255, 0.08);
+        --border-highlight: rgba(255, 255, 255, 0.16);
+        --border-focus: #38bdf8;
+        --text-primary: #f8fafc;
+        --text-secondary: #94a3b8;
+        --text-muted: #64748b;
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.14);
+        --success: #34d399;
+        --success-bg: rgba(52, 211, 153, 0.12);
+        --success-border: rgba(52, 211, 153, 0.3);
+        --warn: #fbbf24;
+        --warn-bg: rgba(251, 191, 36, 0.1);
+        --warn-border: rgba(251, 191, 36, 0.28);
+        --shadow-card: 0 20px 50px -14px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        --shadow-float: 0 18px 40px rgba(0, 0, 0, 0.6);
+        --grid-dot: rgba(255, 255, 255, 0.045);
+        --orb-1: rgba(16, 185, 129, 0.26);
+        --orb-2: rgba(56, 189, 248, 0.22);
+        --orb-3: rgba(124, 58, 237, 0.18);
+    }
+
+    [data-theme="light"] {
+        --bg-base: #f1f5f9;
+        --bg-elevated: rgba(255, 255, 255, 0.8);
+        --bg-elevated-hover: rgba(255, 255, 255, 0.96);
+        --bg-panel: rgba(255, 255, 255, 0.96);
+        --bg-inset: rgba(15, 23, 42, 0.045);
+        --border-subtle: rgba(15, 23, 42, 0.09);
+        --border-highlight: rgba(15, 23, 42, 0.18);
+        --border-focus: #0284c7;
+        --text-primary: #0f172a;
+        --text-secondary: #475569;
+        --text-muted: #64748b;
+        --accent: #0284c7;
+        --accent-soft: rgba(2, 132, 199, 0.12);
+        --success: #059669;
+        --success-bg: rgba(5, 150, 105, 0.1);
+        --success-border: rgba(5, 150, 105, 0.28);
+        --warn: #d97706;
+        --warn-bg: rgba(217, 119, 6, 0.09);
+        --warn-border: rgba(217, 119, 6, 0.26);
+        --shadow-card: 0 18px 42px -14px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        --shadow-float: 0 16px 36px rgba(15, 23, 42, 0.15);
+        --grid-dot: rgba(15, 23, 42, 0.06);
+        --orb-1: rgba(16, 185, 129, 0.16);
+        --orb-2: rgba(56, 189, 248, 0.16);
+        --orb-3: rgba(139, 92, 246, 0.12);
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', 'Noto Sans', sans-serif;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+        background-color: var(--bg-base);
+        color: var(--text-primary);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow-x: hidden;
+        position: relative;
+        padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+        transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    .bg-grid {
+        position: fixed;
+        inset: 0;
+        background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+        background-size: 24px 24px;
+        mask-image: radial-gradient(ellipse 85% 65% at 50% 25%, #000 35%, transparent 100%);
+        -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 25%, #000 35%, transparent 100%);
+        pointer-events: none;
+        z-index: -2;
+    }
+
+    .aurora {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: -1;
+    }
+    .orb {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(110px);
+        opacity: 0.9;
+        animation: drift 14s ease-in-out infinite alternate;
+    }
+    .orb.one {
+        width: 420px;
+        height: 420px;
+        background: var(--orb-1);
+        top: -150px;
+        left: -120px;
+    }
+    .orb.two {
+        width: 380px;
+        height: 380px;
+        background: var(--orb-2);
+        top: 12%;
+        right: -160px;
+        animation-duration: 18s;
+        animation-direction: alternate-reverse;
+    }
+    .orb.three {
+        width: 360px;
+        height: 360px;
+        background: var(--orb-3);
+        bottom: -140px;
+        left: 18%;
+        animation-duration: 16s;
+    }
+    @keyframes drift {
+        0%   { transform: translate3d(0, 0, 0) scale(1); }
+        100% { transform: translate3d(28px, 34px, 0) scale(1.08); }
+    }
+
+    .container {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        flex: 1;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Top Bar */
+    .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        min-height: 48px;
+        padding: 4px 0;
+    }
+
+    .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 7px 13px 7px 9px;
+        border-radius: 999px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        min-width: 0;
+    }
+    .brand-dot {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #10b981, #0ea5e9);
+        display: grid;
+        place-items: center;
+        color: #fff;
+        font-size: 0.68rem;
+        font-weight: 800;
+        flex-shrink: 0;
+        box-shadow: 0 0 14px rgba(16, 185, 129, 0.4);
+    }
+    .brand-name {
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--text-primary);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .topbar-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+    }
+
+    .icon-btn {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+    .icon-btn:hover { background: var(--bg-elevated-hover); border-color: var(--border-highlight); }
+    .icon-btn:active { transform: scale(0.95); }
+    .icon-btn svg { width: 17px; height: 17px; }
+
+    /* Language Selector */
+    .lang-select { position: relative; z-index: 60; }
+    .lang-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        height: 38px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        padding: 0 11px;
+        border-radius: 12px;
+        font-size: 0.82rem;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+    .lang-trigger:hover { background: var(--bg-elevated-hover); border-color: var(--border-highlight); }
+    .lang-trigger:active { transform: scale(0.97); }
+    .lang-trigger .globe { width: 15px; height: 15px; opacity: 0.82; }
+    .lang-trigger .chev  { width: 11px; height: 11px; opacity: 0.58; transition: transform 0.22s ease; }
+    .lang-select.open .chev { transform: rotate(180deg); }
+    .lang-current { max-width: 72px; overflow: hidden; text-overflow: ellipsis; }
+
+    .lang-menu {
+        position: absolute;
+        top: calc(100% + 8px);
+        inset-inline-end: 0;
+        min-width: 184px;
+        padding: 6px;
+        border-radius: 16px;
+        background: var(--bg-panel);
+        backdrop-filter: blur(26px);
+        -webkit-backdrop-filter: blur(26px);
+        border: 1px solid var(--border-highlight);
+        box-shadow: var(--shadow-float);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px) scale(0.97);
+        transform-origin: top right;
+        transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+    }
+    [dir="rtl"] .lang-menu { transform-origin: top left; }
+    .lang-select.open .lang-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+    }
+
+    .lang-option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+        padding: 9px 11px;
+        border: none;
+        background: transparent;
+        border-radius: 11px;
+        color: var(--text-primary);
+        font-size: 0.9rem;
+        cursor: pointer;
+        text-align: start;
+        transition: background 0.14s;
+    }
+    .lang-option:hover { background: var(--bg-elevated-hover); }
+    .lang-option.active { background: var(--accent-soft); }
+    .lang-option .lang-name { display: flex; flex-direction: column; gap: 1px; }
+    .lang-option .lang-native { font-weight: 600; font-size: 0.88rem; line-height: 1.25; }
+    .lang-option .lang-english { font-size: 0.7rem; color: var(--text-secondary); }
+    .lang-option .check { width: 15px; height: 15px; color: var(--accent); opacity: 0; }
+    .lang-option.active .check { opacity: 1; }
+
+    /* Screens */
+    .screens-wrap { flex: 1; display: flex; flex-direction: column; }
+    .screen {
+        display: none;
+        flex-direction: column;
+        gap: 1.25rem;
+        width: 100%;
+    }
+    .screen.active {
+        display: flex;
+        animation: screenEnter 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes screenEnter {
+        from { opacity: 0; transform: translateY(12px) scale(0.99); }
+        to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Profile Hero Panel */
+    .hero-panel {
+        padding: 1.35rem;
+        border-radius: 24px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        box-shadow: var(--shadow-card);
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+    .hero-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .status-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 5px 11px;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: var(--success);
+        background: var(--success-bg);
+        border: 1px solid var(--success-border);
+    }
+    .pulse-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--success);
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.65);
+        animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+        0%   { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.65); }
+        70%  { box-shadow: 0 0 0 7px rgba(52, 211, 153, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+    .region-pill {
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+        padding: 5px 10px;
+        border-radius: 999px;
+        background: var(--bg-inset);
+        border: 1px solid var(--border-subtle);
+    }
+
+    .hero-title {
+        font-size: clamp(1.5rem, 5.5vw, 1.88rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+        color: var(--text-primary);
+    }
+    .hero-subtitle {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+    }
+    .holder-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 0.8rem;
+        border-top: 1px solid var(--border-subtle);
+        font-size: 0.82rem;
+    }
+    .holder-label { color: var(--text-muted); font-weight: 500; }
+    .holder-value { font-weight: 700; color: var(--text-primary); letter-spacing: 0.02em; text-align: end; }
+
+    /* Filter Tabs */
+    .filter-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        padding: 5px;
+        border-radius: 16px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+    }
+    .filter-btn {
+        border: none;
+        background: transparent;
+        color: var(--text-secondary);
+        font-size: 0.84rem;
+        font-weight: 600;
+        padding: 9px 10px;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    }
+    .filter-btn:hover { color: var(--text-primary); }
+    .filter-btn.active {
+        background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(56, 189, 248, 0.2));
+        color: var(--text-primary);
+        box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.3);
+    }
+    [data-theme="light"] .filter-btn.active {
+        background: #ffffff;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08), inset 0 0 0 1px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Selection Grid */
+    .selection-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+
+    .selection-card {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        text-align: start;
+        color: inherit;
+        background: var(--bg-elevated);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        border: 1px solid var(--border-subtle);
+        border-radius: 22px;
+        padding: 1.05rem 1.15rem;
+        box-shadow: var(--shadow-card);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        cursor: pointer;
+        transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s, background 0.22s;
+    }
+    .selection-card.hidden { display: none; }
+    .selection-card::before {
+        content: '';
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: 0;
+        width: 3px;
+        background: var(--card-accent, var(--accent));
+        opacity: 0.78;
+        transition: width 0.22s ease, opacity 0.22s ease;
+    }
+    .selection-card:hover {
+        transform: translateY(-2px);
+        background: var(--bg-elevated-hover);
+        border-color: var(--border-highlight);
+    }
+    .selection-card:hover::before { width: 4px; opacity: 1; }
+    .selection-card:active { transform: scale(0.985); }
+
+    .selection-card[data-bank="snb"]   { --card-accent: linear-gradient(180deg, #10b981, #06b6d4); }
+    .selection-card[data-bank="urpay"] { --card-accent: linear-gradient(180deg, #3b82f6, #6366f1); }
+    .selection-card[data-bank="barq"]  { --card-accent: linear-gradient(180deg, #f59e0b, #ef4444); }
+    .selection-card[data-bank="stc"]   { --card-accent: linear-gradient(180deg, #a855f7, #f59e0b); opacity: 0.88; }
+
+    .bank-brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 0;
+        flex: 1;
+    }
+    .logo-badge {
+        flex: 0 0 50px;
+        width: 50px;
+        height: 50px;
+        display: grid;
+        place-items: center;
+        border-radius: 15px;
+        color: #fff;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.42);
+    }
+    .logo-snb   { background: linear-gradient(135deg, #059669, #0891b2); }
+    .logo-urpay { background: linear-gradient(135deg, #2563eb, #4f46e5); }
+    .logo-barq  { background: linear-gradient(135deg, #d97706, #ea580c); }
+    .logo-stc   { background: linear-gradient(135deg, #6d28d9, #4f46e5); }
+    .logo-badge svg { width: 22px; height: 22px; }
+
+    .bank-meta { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .bank-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .bank-name { font-size: 1.03rem; font-weight: 700; color: var(--text-primary); line-height: 1.25; }
+    .bank-subtitle { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.3; }
+
+    .tag-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 2px 8px;
+        border-radius: 999px;
+        font-size: 0.63rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+    }
+    .tag-primary { background: var(--success-bg); border: 1px solid var(--success-border); color: var(--success); }
+    .tag-warn { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn); }
+
+    .card-chevron {
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        background: var(--bg-inset);
+        display: grid;
+        place-items: center;
+        color: var(--text-secondary);
+        flex-shrink: 0;
+        transition: transform 0.2s, color 0.2s;
+    }
+    .selection-card:hover .card-chevron { color: var(--text-primary); transform: translateX(3px); }
+    [dir="rtl"] .card-chevron svg { transform: scaleX(-1); }
+    [dir="rtl"] .selection-card:hover .card-chevron { transform: translateX(-3px); }
+    .card-chevron svg { width: 16px; height: 16px; }
+
+    /* Details Screen */
+    .details-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .back-btn {
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        padding: 9px 14px;
+        border-radius: 13px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+    .back-btn:hover { background: var(--bg-elevated-hover); border-color: var(--border-highlight); }
+    .back-btn:active { transform: scale(0.96); }
+    .back-btn svg { width: 16px; height: 16px; }
+    [dir="rtl"] .back-btn svg { transform: scaleX(-1); }
+
+    .details-heading {
+        font-size: 1.22rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text-primary);
+        text-align: end;
+    }
+
+    /* Clean Personal Account Summary Banner (non-bank-card style) */
+    .summary-banner {
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px;
+        padding: 1.35rem 1.4rem;
+        color: #ffffff;
+        box-shadow: 0 22px 44px -14px rgba(0, 0, 0, 0.52);
+        display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        isolation: isolate;
+    }
+    .summary-banner.theme-snb   { background: linear-gradient(135deg, #064e3b 0%, #047857 52%, #0369a1 100%); }
+    .summary-banner.theme-urpay { background: linear-gradient(135deg, #172554 0%, #1d4ed8 55%, #4338ca 100%); }
+    .summary-banner.theme-barq  { background: linear-gradient(135deg, #431407 0%, #c2410c 52%, #d97706 100%); }
+    .summary-banner.theme-stc   { background: linear-gradient(135deg, #2e1065 0%, #5b21b6 55%, #3730a3 100%); }
+
+    .summary-banner::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background:
+            radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.22) 0%, transparent 45%),
+            radial-gradient(circle at 10% 92%, rgba(255, 255, 255, 0.1) 0%, transparent 40%);
+        pointer-events: none;
+        z-index: -1;
+    }
+
+    .summary-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .summary-name { font-size: 1.22rem; font-weight: 800; letter-spacing: 0.01em; }
+    .summary-type { font-size: 0.8rem; color: rgba(255, 255, 255, 0.78); font-weight: 500; margin-top: 2px; }
+    .summary-tag {
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 0.66rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+    .summary-value {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: clamp(0.84rem, 3.6vw, 1.04rem);
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: #ffffff;
+        direction: ltr;
+        text-align: left;
+        word-break: break-word;
+        line-height: 1.45;
+        padding: 10px 12px;
+        border-radius: 13px;
+        background: rgba(0, 0, 0, 0.22);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    /* Details Card */
+    .glass-card {
+        background: var(--bg-elevated);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        border: 1px solid var(--border-subtle);
+        border-radius: 24px;
+        padding: 1.3rem;
+        box-shadow: var(--shadow-card);
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+    }
+
+    .details-hint-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 0.82rem;
+        color: var(--text-secondary);
+        padding-bottom: 0.85rem;
+        border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .info-grid { display: flex; flex-direction: column; gap: 1rem; }
+    .info-row { display: flex; flex-direction: column; gap: 7px; }
+    .info-label {
+        color: var(--text-secondary);
+        font-weight: 500;
+        font-size: 0.8rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+    .info-box {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--bg-inset);
+        border: 1px solid var(--border-subtle);
+        border-radius: 15px;
+        padding: 6px 6px 6px 14px;
+        transition: border-color 0.2s;
+    }
+    [dir="rtl"] .info-box { padding: 6px 14px 6px 6px; }
+    .info-box:hover { border-color: var(--border-highlight); }
+
+    .info-value {
+        flex: 1;
+        min-width: 0;
+        color: var(--text-primary);
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.88rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+        direction: ltr;
+        text-align: left;
+        unicode-bidi: isolate;
+        padding: 7px 0;
+    }
+    .info-value::-webkit-scrollbar { display: none; }
+    .info-value.text-val {
+        font-family: 'Outfit', system-ui, sans-serif;
+        font-size: 0.94rem;
+        font-weight: 600;
+        white-space: normal;
+        letter-spacing: 0.01em;
+    }
+
+    .copy-btn {
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--bg-elevated-hover);
+        border: 1px solid var(--border-highlight);
+        color: var(--text-primary);
+        padding: 9px 13px;
+        border-radius: 11px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.18s, border-color 0.18s, color 0.18s, transform 0.14s;
+    }
+    .copy-btn svg { width: 14px; height: 14px; }
+    .copy-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+    .copy-btn:active { transform: scale(0.96); }
+    .copy-btn.copied {
+        background: var(--success-bg);
+        border-color: var(--success-border);
+        color: var(--success);
+    }
+
+    .quick-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding-top: 0.25rem;
+    }
+    .action-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: transform 0.16s, opacity 0.2s, background 0.2s, border-color 0.2s;
+    }
+    .action-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .action-btn:active { transform: scale(0.97); }
+    .action-btn.primary {
+        background: linear-gradient(135deg, #10b981, #0284c7);
+        color: #ffffff;
+        box-shadow: 0 10px 24px -8px rgba(2, 132, 199, 0.55);
+    }
+    .action-btn.primary:hover { opacity: 0.94; }
+    .action-btn.primary.copied { background: linear-gradient(135deg, #059669, #10b981); }
+    .action-btn.secondary {
+        background: var(--bg-inset);
+        border-color: var(--border-highlight);
+        color: var(--text-primary);
+    }
+    .action-btn.secondary:hover { background: var(--bg-elevated-hover); }
+
+    .toggle-format-btn {
+        background: none;
+        border: none;
+        color: var(--accent);
+        font-size: 0.72rem;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 0;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    /* Unavailable State */
+    .unavailable-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+        padding: 1.5rem 0.75rem 1.25rem;
+    }
+    .unavailable-icon {
+        width: 68px;
+        height: 68px;
+        border-radius: 22px;
+        display: grid;
+        place-items: center;
+        background: var(--warn-bg);
+        border: 1px solid var(--warn-border);
+        color: var(--warn);
+        box-shadow: 0 0 0 10px rgba(251, 191, 36, 0.05);
+    }
+    .unavailable-icon svg { width: 30px; height: 30px; }
+    .unavailable-title { font-size: 1.04rem; font-weight: 700; color: var(--warn); line-height: 1.4; }
+    .unavailable-msg { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; max-width: 340px; }
+
+    /* Footer */
+    .footer {
+        border-top: 1px solid var(--border-subtle);
+        padding-top: 1.25rem;
+        margin-top: 0.4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .footer-title {
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--text-muted);
+        text-align: center;
+    }
+    .social-grid {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9px;
+    }
+    .social-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 15px;
+        border-radius: 14px;
+        background: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        text-decoration: none;
+        font-size: 0.83rem;
+        font-weight: 600;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition: transform 0.18s, border-color 0.2s, background 0.2s, color 0.2s;
+    }
+    .social-link svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .social-link:hover { transform: translateY(-2px); }
+    .social-link:active { transform: scale(0.97); }
+    .social-link.whatsapp:hover { color: #22c55e; border-color: rgba(34, 197, 94, 0.45); background: rgba(34, 197, 94, 0.08); }
+    .social-link.telegram:hover { color: #0ea5e9; border-color: rgba(14, 165, 233, 0.45); background: rgba(14, 165, 233, 0.08); }
+    .social-link.group:hover    { color: #a855f7; border-color: rgba(168, 85, 247, 0.45); background: rgba(168, 85, 247, 0.08); }
+
+    .disclaimer-note {
+        font-size: 0.72rem;
+        color: var(--text-muted);
+        text-align: center;
+        line-height: 1.5;
+        max-width: 440px;
+        margin: 2px auto 0;
+    }
+
+    /* Toast */
+    #toast {
+        position: fixed;
+        bottom: calc(24px + env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%) translateY(20px) scale(0.96);
+        background: var(--bg-panel);
+        backdrop-filter: blur(22px);
+        -webkit-backdrop-filter: blur(22px);
+        border: 1px solid var(--border-highlight);
+        color: var(--text-primary);
+        padding: 11px 20px;
+        border-radius: 999px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        box-shadow: var(--shadow-float);
+        opacity: 0;
+        transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+        pointer-events: none;
+        z-index: 1000;
+        max-width: calc(100vw - 32px);
+        text-align: center;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+
+    button:focus-visible, a:focus-visible {
+        outline: 2px solid var(--border-focus);
+        outline-offset: 2px;
+    }
+
+    @media (max-width: 400px) {
+        .lang-trigger .lang-current { max-width: 48px; }
+        .quick-actions { grid-template-columns: 1fr; }
+        .details-heading { font-size: 1.08rem; }
+        .brand-name { font-size: 0.82rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation-duration: 0.001ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.001ms !important;
+        }
+    }
+
+    @media (prefers-contrast: more) {
+        :root {
+            --border-subtle: rgba(255, 255, 255, 0.28);
+            --border-highlight: rgba(255, 255, 255, 0.48);
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true">
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+    <div class="orb three"></div>
+</div>
+
+<div class="container">
+
+    <header class="topbar">
+        <div class="brand-pill">
+            <span class="brand-dot" aria-hidden="true">M</span>
+            <span class="brand-name">Muzahid_Root</span>
+        </div>
+
+        <div class="topbar-controls">
+            <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+                <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                </svg>
+                <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                </svg>
+            </button>
+
+            <div class="lang-select" id="langSelect">
+                <button type="button" class="lang-trigger" id="langTrigger"
+                        aria-haspopup="listbox" aria-expanded="false" aria-label="Select Language">
+                    <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="2" y1="12" x2="22" y2="12"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span class="lang-current">English</span>
+                    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+
+                <div class="lang-menu" id="langMenu" role="listbox" aria-label="Select Language">
+                    <button type="button" class="lang-option" data-lang="en" role="option">
+                        <span class="lang-name"><span class="lang-native">English</span><span class="lang-english">English</span></span>
+                        <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                    <button type="button" class="lang-option" data-lang="bn" role="option">
+                        <span class="lang-name"><span class="lang-native">বাংলা</span><span class="lang-english">Bangla</span></span>
+                        <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                    <button type="button" class="lang-option" data-lang="ar" role="option">
+                        <span class="lang-name"><span class="lang-native">العربية</span><span class="lang-english">Arabic</span></span>
+                        <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                    <button type="button" class="lang-option" data-lang="ur" role="option">
+                        <span class="lang-name"><span class="lang-native">اردو</span><span class="lang-english">Urdu</span></span>
+                        <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                    <button type="button" class="lang-option" data-lang="hi" role="option">
+                        <span class="lang-name"><span class="lang-native">हिन्दी</span><span class="lang-english">Hindi</span></span>
+                        <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="screens-wrap">
+
+        <!-- HOME SCREEN -->
+        <section id="screen-home" class="screen active" aria-label="Choose a transfer method">
+            <div class="hero-panel">
+                <div class="hero-top">
+                    <span class="status-chip">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span data-i18n="statusActive">3 Active Methods</span>
+                    </span>
+                    <span class="region-pill">SAR • KSA</span>
+                </div>
+                <div>
+                    <h1 class="hero-title" data-i18n="pageTitle">Payment Details</h1>
+                    <p class="hero-subtitle" data-i18n="pageSubtitle">Personal transfer information for MD Muzahidul Islam</p>
+                </div>
+                <div class="holder-bar">
+                    <span class="holder-label" data-i18n="accountName">Account Name</span>
+                    <span class="holder-value">MD MUZAHIDUL ISLAM</span>
+                </div>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter transfer methods">
+                <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">All</button>
+                <button type="button" class="filter-btn" data-filter="bank" role="tab" aria-selected="false" data-i18n="filterBank">Bank</button>
+                <button type="button" class="filter-btn" data-filter="wallet" role="tab" aria-selected="false" data-i18n="filterWallet">Wallets</button>
+            </div>
+
+            <div class="selection-grid" id="selection-grid">
+                <button type="button" class="selection-card" data-bank="snb" data-category="bank">
+                    <span class="bank-brand">
+                        <span class="logo-badge logo-snb" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/>
+                            </svg>
+                        </span>
+                        <span class="bank-meta">
+                            <span class="bank-title-row">
+                                <span class="bank-name">SNB-NEO Bank</span>
+                                <span class="tag-pill tag-primary" data-i18n="recommended">Active</span>
+                            </span>
+                            <span class="bank-subtitle" data-i18n="snbSubtitle">SNB-NEO Bank Account • IBAN</span>
+                        </span>
+                    </span>
+                    <span class="card-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </span>
+                </button>
+
+                <button type="button" class="selection-card" data-bank="urpay" data-category="wallet">
+                    <span class="bank-brand">
+                        <span class="logo-badge logo-urpay" aria-hidden="true">URP</span>
+                        <span class="bank-meta">
+                            <span class="bank-title-row">
+                                <span class="bank-name">Urpay</span>
+                            </span>
+                            <span class="bank-subtitle" data-i18n="walletSubtitle">Digital Wallet</span>
+                        </span>
+                    </span>
+                    <span class="card-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </span>
+                </button>
+
+                <button type="button" class="selection-card" data-bank="barq" data-category="wallet">
+                    <span class="bank-brand">
+                        <span class="logo-badge logo-barq" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </span>
+                        <span class="bank-meta">
+                            <span class="bank-title-row">
+                                <span class="bank-name">Barq</span>
+                            </span>
+                            <span class="bank-subtitle" data-i18n="walletSubtitle">Digital Wallet</span>
+                        </span>
+                    </span>
+                    <span class="card-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </span>
+                </button>
+
+                <button type="button" class="selection-card" data-bank="stc" data-category="wallet">
+                    <span class="bank-brand">
+                        <span class="logo-badge logo-stc" aria-hidden="true">STC</span>
+                        <span class="bank-meta">
+                            <span class="bank-title-row">
+                                <span class="bank-name">STC pay</span>
+                                <span class="tag-pill tag-warn" data-i18n="unavailable">Unavailable</span>
+                            </span>
+                            <span class="bank-subtitle" data-i18n="walletSubtitle">Digital Wallet</span>
+                        </span>
+                    </span>
+                    <span class="card-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <!-- DETAILS SCREEN -->
+        <section id="screen-details" class="screen" aria-label="Transfer details">
+            <div class="details-topbar">
+                <button type="button" class="back-btn" id="back-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m15 18-6-6 6-6"/>
+                    </svg>
+                    <span data-i18n="back">Back</span>
+                </button>
+                <h1 class="details-heading" id="details-title">Account Details</h1>
+            </div>
+
+            <div class="summary-banner theme-snb" id="summary-banner">
+                <div class="summary-top">
+                    <div>
+                        <div class="summary-name" id="detail-bank-name">SNB-NEO Bank</div>
+                        <div class="summary-type" id="detail-bank-subtitle">SNB-NEO Bank Account • IBAN</div>
+                    </div>
+                    <span class="summary-tag" id="summary-tag">IBAN • SAR</span>
+                </div>
+                <div class="summary-value" id="summary-value">SA87 1000 0062 3002 0681 8203</div>
+            </div>
+
+            <div class="glass-card" id="details-glass-card">
+                <div class="details-hint-row" id="details-hint-row">
+                    <span id="details-hint" data-i18n="copyHint">Tap to copy individual fields or all details</span>
+                </div>
+
+                <div class="info-grid" id="detail-rows-container"></div>
+
+                <div class="quick-actions" id="quick-actions">
+                    <button type="button" class="action-btn primary" id="copy-all-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                        <span id="copy-all-label" data-i18n="copyAll">Copy All</span>
+                    </button>
+                    <button type="button" class="action-btn secondary" id="share-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                        <span data-i18n="share">Share</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-title" data-i18n="footerFollow">Connect with me</div>
+        <div class="social-grid">
+            <a class="social-link whatsapp" href="https://wa.me/966545191150" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span data-i18n="whatsapp">WhatsApp</span>
+            </a>
+
+            <a class="social-link telegram" href="https://t.me/muzahid_root" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.26-1.91.178-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span data-i18n="telegram">Telegram</span>
+            </a>
+
+            <a class="social-link group" href="https://t.me/auto_muzahid" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.19-.08-.05-.19-.02-.27 0-.11.03-1.87 1.19-5.29 3.5-.5.34-1.14.52-1.64.5-.55-.01-1.34-.26-2-.47-.8-.26-1.42-.4-1.37-.85.03-.23.35-.47.97-.71 3.79-1.65 6.32-2.74 7.59-3.27 3.61-1.5 4.36-1.76 4.85-1.77.11 0 .35.03.5.17.13.12.17.29.18.41 0 .06.02.32 0 .46z"/>
+                </svg>
+                <span data-i18n="telegramGroup">Telegram Group</span>
+            </a>
+        </div>
+        <p class="disclaimer-note" data-i18n="disclaimer">Personal contact &amp; transfer details page owned by MD Muzahidul Islam (Muzahid_Root). This static page is not affiliated with any bank and never collects logins, passwords, or payments.</p>
+    </footer>
+
+</div>
+
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<script>
+(function () {
+    'use strict';
+
+    const i18n = {
+        en: {
+            pageTitle: 'Payment Details',
+            pageSubtitle: 'Personal transfer information for MD Muzahidul Islam',
+            statusActive: '3 Active Methods',
+            filterAll: 'All',
+            filterBank: 'Bank',
+            filterWallet: 'Wallets',
+            recommended: 'Active',
+            back: 'Back',
+            copy: 'Copy',
+            copied: 'Copied',
+            copyAll: 'Copy All',
+            share: 'Share',
+            spacedView: 'Grouped',
+            rawView: 'Compact',
+            copiedToast: 'Copied to clipboard!',
+            copiedAllToast: 'All details copied!',
+            sharedToast: 'Ready to share!',
+            copyFailed: 'Copy failed — please select the text manually',
+            detailsTitle: '{name}',
+            copyHint: 'Tap to copy individual fields or all details',
+            ibanNumber: 'IBAN Number',
+            accountName: 'Account Name',
+            mobileNumber: 'Mobile Number',
+            snbSubtitle: 'SNB-NEO Bank Account • IBAN',
+            walletSubtitle: 'Digital Wallet',
+            unavailable: 'Unavailable',
+            stcUnavailableTitle: 'STC pay / STC Bank is currently unavailable',
+            stcUnavailableMsg: 'Please use SNB-NEO Bank, Urpay, Barq, or contact the admin.',
+            footerFollow: 'Connect with me',
+            whatsapp: 'WhatsApp',
+            telegram: 'Telegram',
+            telegramGroup: 'Telegram Group',
+            disclaimer: 'Personal contact & transfer details page owned by MD Muzahidul Islam (Muzahid_Root). This static page is not affiliated with any bank and never collects logins, passwords, or payments.'
+        },
+        bn: {
+            pageTitle: 'পেমেন্ট বিবরণ',
+            pageSubtitle: 'MD Muzahidul Islam এর ব্যক্তিগত লেনদেনের তথ্য',
+            statusActive: '৩টি সক্রিয় মাধ্যম',
+            filterAll: 'সবগুলো',
+            filterBank: 'ব্যাংক',
+            filterWallet: 'ওয়ালেট',
+            recommended: 'সক্রিয়',
+            back: 'ফিরে যান',
+            copy: 'কপি',
+            copied: 'হয়েছে',
+            copyAll: 'সব কপি করুন',
+            share: 'শেয়ার',
+            spacedView: 'গ্রুপ করে দেখুন',
+            rawView: 'একত্রে দেখুন',
+            copiedToast: 'ক্লিপবোর্ডে কপি হয়েছে!',
+            copiedAllToast: 'সব বিবরণ কপি হয়েছে!',
+            sharedToast: 'শেয়ার করার জন্য প্রস্তুত!',
+            copyFailed: 'কপি ব্যর্থ হয়েছে — অনুগ্রহ করে টেক্সট ম্যানুয়ালি নির্বাচন করুন',
+            detailsTitle: '{name}',
+            copyHint: 'আলাদাভাবে বা সব তথ্য একসাথে কপি করুন',
+            ibanNumber: 'আইবিএএন নম্বর',
+            accountName: 'অ্যাকাউন্টের নাম',
+            mobileNumber: 'মোবাইল নম্বর',
+            snbSubtitle: 'SNB-NEO ব্যাংক অ্যাকাউন্ট • IBAN',
+            walletSubtitle: 'ডিজিটাল ওয়ালেট',
+            unavailable: 'অনুপলব্ধ',
+            stcUnavailableTitle: 'STC pay / STC Bank বর্তমানে অনুপলব্ধ',
+            stcUnavailableMsg: 'অনুগ্রহ করে SNB-NEO Bank, Urpay, Barq ব্যবহার করুন অথবা অ্যাডমিনের সাথে যোগাযোগ করুন।',
+            footerFollow: 'আমার সাথে যুক্ত হোন',
+            whatsapp: 'হোয়াটসঅ্যাপ',
+            telegram: 'টেলিগ্রাম',
+            telegramGroup: 'টেলিগ্রাম গ্রুপ',
+            disclaimer: 'MD Muzahidul Islam (Muzahid_Root) এর ব্যক্তিগত যোগাযোগ ও লেনদেন তথ্যের পেজ। এটি কোনো ব্যাংকের সাথে যুক্ত নয় এবং কোনো লগইন বা পাসওয়ার্ড সংগ্রহ করে না।'
+        },
+        ar: {
+            pageTitle: 'تفاصيل الدفع',
+            pageSubtitle: 'معلومات التحويل الشخصية لـ MD Muzahidul Islam',
+            statusActive: '3 طرق متاحة',
+            filterAll: 'الكل',
+            filterBank: 'بنك',
+            filterWallet: 'محافظ',
+            recommended: 'نشط',
+            back: 'رجوع',
+            copy: 'نسخ',
+            copied: 'تم النسخ',
+            copyAll: 'نسخ الكل',
+            share: 'مشاركة',
+            spacedView: 'مقسّم',
+            rawView: 'متصل',
+            copiedToast: 'تم النسخ إلى الحافظة!',
+            copiedAllToast: 'تم نسخ جميع التفاصيل!',
+            sharedToast: 'جاهز للمشاركة!',
+            copyFailed: 'فشل النسخ — يرجى تحديد النص يدويًا',
+            detailsTitle: '{name}',
+            copyHint: 'اضغط لنسخ كل حقل أو جميع التفاصيل دفعة واحدة',
+            ibanNumber: 'رقم الآيبان',
+            accountName: 'اسم الحساب',
+            mobileNumber: 'رقم الجوال',
+            snbSubtitle: 'حساب بنك SNB-NEO • آيبان',
+            walletSubtitle: 'محفظة رقمية',
+            unavailable: 'غير متاح',
+            stcUnavailableTitle: 'STC pay / STC Bank غير متاح حاليًا',
+            stcUnavailableMsg: 'يرجى استخدام SNB-NEO Bank أو Urpay أو Barq أو التواصل مع المسؤول.',
+            footerFollow: 'تواصل معي',
+            whatsapp: 'واتساب',
+            telegram: 'تيليجرام',
+            telegramGroup: 'مجموعة تيليجرام',
+            disclaimer: 'صفحة معلومات تواصل وتحويل شخصية مملوكة لـ MD Muzahidul Islam (Muzahid_Root). هذه الصفحة غير تابعة لأي بنك ولا تطلب أي كلمات مرور أو تسجيل دخول.'
+        },
+        ur: {
+            pageTitle: 'ادائیگی کی تفصیلات',
+            pageSubtitle: 'MD Muzahidul Islam کی ذاتی منتقلی کی معلومات',
+            statusActive: '3 فعال طریقے',
+            filterAll: 'سب',
+            filterBank: 'بینک',
+            filterWallet: 'والٹس',
+            recommended: 'فعال',
+            back: 'واپس',
+            copy: 'کاپی',
+            copied: 'ہو گیا',
+            copyAll: 'سب کاپی کریں',
+            share: 'شیئر',
+            spacedView: 'تقسیم شدہ',
+            rawView: 'اکٹھا',
+            copiedToast: 'کلپ بورڈ پر کاپی ہو گیا!',
+            copiedAllToast: 'تمام تفصیلات کاپی ہو گئیں!',
+            sharedToast: 'شیئر کرنے کے لیے تیار!',
+            copyFailed: 'کاپی ناکام — براہ کرم متن دستی طور پر منتخب کریں',
+            detailsTitle: '{name}',
+            copyHint: 'ہر فیلڈ یا تمام تفصیلات ایک ساتھ کاپی کریں',
+            ibanNumber: 'آئی بی اے این نمبر',
+            accountName: 'اکاؤنٹ کا نام',
+            mobileNumber: 'موبائل نمبر',
+            snbSubtitle: 'SNB-NEO بینک اکاؤنٹ • IBAN',
+            walletSubtitle: 'ڈیجیٹل والٹ',
+            unavailable: 'دستیاب نہیں',
+            stcUnavailableTitle: 'STC pay / STC Bank فی الحال دستیاب نہیں ہے',
+            stcUnavailableMsg: 'براہ کرم SNB-NEO Bank، Urpay یا Barq استعمال کریں یا ایڈمن سے رابطہ کریں۔',
+            footerFollow: 'مجھ سے جڑیں',
+            whatsapp: 'واٹس ایپ',
+            telegram: 'ٹیلی گرام',
+            telegramGroup: 'ٹیلی گرام گروپ',
+            disclaimer: 'یہ MD Muzahidul Islam (Muzahid_Root) کا ذاتی رابطہ اور ٹرانسفر صفحہ ہے۔ یہ کسی بینک سے منسلک نہیں اور نہ ہی کوئی لاگ ان یا پاس ورڈ طلب کرتا ہے۔'
+        },
+        hi: {
+            pageTitle: 'भुगतान विवरण',
+            pageSubtitle: 'MD Muzahidul Islam की व्यक्तिगत ट्रांसफर जानकारी',
+            statusActive: '3 सक्रिय माध्यम',
+            filterAll: 'सभी',
+            filterBank: 'बैंक',
+            filterWallet: 'वॉलेट',
+            recommended: 'सक्रिय',
+            back: 'वापस',
+            copy: 'कॉपी',
+            copied: 'हो गया',
+            copyAll: 'सभी कॉपी करें',
+            share: 'शेयर',
+            spacedView: 'समूहित',
+            rawView: 'संक्षिप्त',
+            copiedToast: 'क्लिपबोर्ड पर कॉपी हो गया!',
+            copiedAllToast: 'सभी विवरण कॉपी हो गए!',
+            sharedToast: 'साझा करने के लिए तैयार!',
+            copyFailed: 'कॉपी विफल — कृपया टेक्स्ट को मैन्युअल रूप से चुनें',
+            detailsTitle: '{name}',
+            copyHint: 'किसी भी विवरण या सभी जानकारी को एक साथ कॉपी करें',
+            ibanNumber: 'IBAN नंबर',
+            accountName: 'खाताधारक का नाम',
+            mobileNumber: 'मोबाइल नंबर',
+            snbSubtitle: 'SNB-NEO बैंक खाता • IBAN',
+            walletSubtitle: 'डिजिटल वॉलेट',
+            unavailable: 'अनुपलब्ध',
+            stcUnavailableTitle: 'STC pay / STC Bank वर्तमान में अनुपलब्ध है',
+            stcUnavailableMsg: 'कृपया SNB-NEO Bank, Urpay, Barq उपयोग करें या व्यवस्थापक से संपर्क करें।',
+            footerFollow: 'मुझसे जुड़ें',
+            whatsapp: 'व्हाट्सएप',
+            telegram: 'टेलीग्राम',
+            telegramGroup: 'टेलीग्राम समूह',
+            disclaimer: 'यह MD Muzahidul Islam (Muzahid_Root) का व्यक्तिगत संपर्क और ट्रांसफर विवरण पेज है। यह किसी बैंक से संबद्ध नहीं है और कोई लॉगिन या पासवर्ड एकत्र नहीं करता।'
+        }
+    };
+
+    const langNames = {
+        en: { native: 'English' },
+        bn: { native: 'বাংলা'   },
+        ar: { native: 'العربية' },
+        ur: { native: 'اردو'    },
+        hi: { native: 'हिन्दी'   }
+    };
+
+    const bankData = {
+        snb: {
+            name: 'SNB-NEO Bank',
+            subtitleKey: 'snbSubtitle',
+            themeClass: 'theme-snb',
+            badge: 'IBAN • SAR',
+            primaryDisplay: 'SA8710000062300206818203',
+            fields: [
+                { labelKey: 'ibanNumber',  value: 'SA8710000062300206818203', type: 'iban' },
+                { labelKey: 'accountName', value: 'MD MUZAHIDUL ISLAM',       type: 'text' }
+            ]
+        },
+        urpay: {
+            name: 'Urpay',
+            subtitleKey: 'walletSubtitle',
+            themeClass: 'theme-urpay',
+            badge: 'WALLET • SAR',
+            primaryDisplay: '0558132359',
+            fields: [
+                { labelKey: 'mobileNumber', value: '0558132359',         type: 'mono' },
+                { labelKey: 'accountName',  value: 'MD MUZAHIDUL ISLAM', type: 'text' }
+            ]
+        },
+        barq: {
+            name: 'Barq',
+            subtitleKey: 'walletSubtitle',
+            themeClass: 'theme-barq',
+            badge: 'WALLET • SAR',
+            primaryDisplay: '0558132359',
+            fields: [
+                { labelKey: 'mobileNumber', value: '0558132359',         type: 'mono' },
+                { labelKey: 'accountName',  value: 'MD MUZAHIDUL ISLAM', type: 'text' }
+            ]
+        },
+        stc: {
+            name: 'STC pay',
+            subtitleKey: 'walletSubtitle',
+            themeClass: 'theme-stc',
+            badge: 'UNAVAILABLE',
+            primaryDisplay: '— — — —',
+            unavailable: true,
+            fields: []
+        }
+    };
+
+    const COPY_SVG  = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>';
+    const CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+
+    let currentLang = 'en';
+    let currentTheme = 'dark';
+    let groupIban = true;
+    let currentBankKey = null;
+
+    try {
+        const savedLang = localStorage.getItem('muzahid_lang');
+        if (savedLang && i18n[savedLang]) currentLang = savedLang;
+        const savedTheme = localStorage.getItem('muzahid_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') currentTheme = savedTheme;
+    } catch (e) {}
+
+    const t = () => i18n[currentLang];
+
+    const screenHome      = document.getElementById('screen-home');
+    const screenDetails   = document.getElementById('screen-details');
+    const rowsContainer   = document.getElementById('detail-rows-container');
+    const summaryBanner   = document.getElementById('summary-banner');
+    const summaryValue    = document.getElementById('summary-value');
+    const summaryTag      = document.getElementById('summary-tag');
+    const detailsTitle    = document.getElementById('details-title');
+    const detailBankName  = document.getElementById('detail-bank-name');
+    const detailBankSub   = document.getElementById('detail-bank-subtitle');
+    const detailsHintRow  = document.getElementById('details-hint-row');
+    const quickActions    = document.getElementById('quick-actions');
+    const copyAllBtn      = document.getElementById('copy-all-btn');
+    const copyAllLabel    = document.getElementById('copy-all-label');
+    const shareBtn        = document.getElementById('share-btn');
+    const toastEl         = document.getElementById('toast');
+    const themeToggle     = document.getElementById('themeToggle');
+    const themeIconSun    = document.getElementById('themeIconSun');
+    const themeIconMoon   = document.getElementById('themeIconMoon');
+
+    function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, c => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[c]));
+    }
+
+    function formatIban(raw) {
+        return raw.replace(/(.{4})(?=.)/g, '$1 ');
+    }
+
+    function applyTheme(theme) {
+        currentTheme = theme;
+        document.documentElement.setAttribute('data-theme', theme);
+        themeIconSun.style.display = theme === 'dark' ? 'none' : 'block';
+        themeIconMoon.style.display = theme === 'dark' ? 'block' : 'none';
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#07080f' : '#f1f5f9');
+        try { localStorage.setItem('muzahid_theme', theme); } catch (e) {}
+    }
+
+    themeToggle.addEventListener('click', () => {
+        applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const filter = btn.dataset.filter;
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                const active = b === btn;
+                b.classList.toggle('active', active);
+                b.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+            document.querySelectorAll('.selection-card').forEach(card => {
+                const show = filter === 'all' || card.dataset.category === filter;
+                card.classList.toggle('hidden', !show);
+            });
+        });
+    });
+
+    function buildShareText(data) {
+        const lines = [data.name];
+        data.fields.forEach(f => {
+            lines.push(`${t()[f.labelKey]}: ${f.value}`);
+        });
+        return lines.join('\n');
+    }
+
+    function renderDetails(key) {
+        const data = bankData[key];
+        if (!data) return;
+        const tr = t();
+
+        summaryBanner.className = `summary-banner ${data.themeClass}`;
+        detailBankName.textContent = data.name;
+        detailBankSub.textContent = tr[data.subtitleKey];
+        detailsTitle.textContent = tr.detailsTitle.replace('{name}', data.name);
+        summaryTag.textContent = data.badge;
+
+        if (data.unavailable) {
+            summaryValue.textContent = data.primaryDisplay;
+            detailsHintRow.style.display = 'none';
+            quickActions.style.display = 'none';
+            rowsContainer.innerHTML = `
+                <div class="unavailable-box">
+                    <div class="unavailable-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </div>
+                    <div class="unavailable-title">${escapeHtml(tr.stcUnavailableTitle)}</div>
+                    <div class="unavailable-msg">${escapeHtml(tr.stcUnavailableMsg)}</div>
+                </div>
+            `;
+            return;
+        }
+
+        const primaryDisplay = key === 'snb' && groupIban
+            ? formatIban(data.primaryDisplay)
+            : data.primaryDisplay;
+        summaryValue.textContent = primaryDisplay;
+
+        detailsHintRow.style.display = 'flex';
+        quickActions.style.display = 'grid';
+
+        rowsContainer.innerHTML = data.fields.map(field => {
+            const isIban = field.type === 'iban';
+            const valueClass = field.type === 'text' ? 'info-value text-val' : 'info-value';
+            const displayVal = isIban && groupIban ? formatIban(field.value) : field.value;
+            const metaRight = isIban
+                ? `<button type="button" class="toggle-format-btn" id="toggleIbanFormat">${escapeHtml(groupIban ? tr.rawView : tr.spacedView)}</button>`
+                : '';
+            return `
+                <div class="info-row">
+                    <div class="info-label">
+                        <span>${escapeHtml(tr[field.labelKey])}</span>
+                        ${metaRight}
+                    </div>
+                    <div class="info-box">
+                        <span class="${valueClass}">${escapeHtml(displayVal)}</span>
+                        <button type="button" class="copy-btn"
+                                data-copy="${escapeHtml(field.value)}"
+                                aria-label="${escapeHtml(tr.copy)}">
+                            ${COPY_SVG}
+                            <span class="copy-label">${escapeHtml(tr.copy)}</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        const toggleBtn = document.getElementById('toggleIbanFormat');
+        if (toggleBtn) {
+            toggleBtn.addEventListener('click', () => {
+                groupIban = !groupIban;
+                renderDetails(key);
+            });
+        }
+    }
+
+    function render() {
+        const state = history.state;
+        if (state && state.view === 'details' && bankData[state.bank]) {
+            currentBankKey = state.bank;
+            renderDetails(state.bank);
+            screenHome.classList.remove('active');
+            screenDetails.classList.add('active');
+        } else {
+            currentBankKey = null;
+            screenDetails.classList.remove('active');
+            screenHome.classList.add('active');
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function applyTranslations() {
+        const tr = t();
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir  = (currentLang === 'ar' || currentLang === 'ur') ? 'rtl' : 'ltr';
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (tr[key] != null) el.textContent = tr[key];
+        });
+
+        const langCurrent = document.querySelector('.lang-current');
+        if (langCurrent) langCurrent.textContent = langNames[currentLang].native;
+
+        document.querySelectorAll('.lang-option').forEach(opt => {
+            const active = opt.dataset.lang === currentLang;
+            opt.classList.toggle('active', active);
+            opt.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+
+        if (currentBankKey && screenDetails.classList.contains('active')) {
+            renderDetails(currentBankKey);
+        }
+    }
+
+    function setLanguage(lang) {
+        if (!i18n[lang] || lang === currentLang) return;
+        currentLang = lang;
+        try { localStorage.setItem('muzahid_lang', lang); } catch (e) {}
+        applyTranslations();
+    }
+
+    function showDetails(key) {
+        if (!bankData[key]) return;
+        history.pushState({ view: 'details', bank: key }, '', '#' + key);
+        render();
+    }
+
+    function goHome() {
+        if (history.state && history.state.view === 'details') {
+            history.back();
+        } else {
+            history.replaceState({ view: 'home' }, '', location.pathname + location.search);
+            render();
+        }
+    }
+
+    document.querySelectorAll('.selection-card').forEach(card => {
+        card.addEventListener('click', () => showDetails(card.dataset.bank));
+    });
+    document.getElementById('back-btn').addEventListener('click', goHome);
+    window.addEventListener('popstate', render);
+
+    const langSelect  = document.getElementById('langSelect');
+    const langTrigger = document.getElementById('langTrigger');
+
+    function toggleLangMenu(open) {
+        const isOpen = open != null ? open : !langSelect.classList.contains('open');
+        langSelect.classList.toggle('open', isOpen);
+        langTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    langTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleLangMenu();
+    });
+
+    document.querySelectorAll('.lang-option').forEach(opt => {
+        opt.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setLanguage(opt.dataset.lang);
+            toggleLangMenu(false);
+        });
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!langSelect.contains(e.target)) toggleLangMenu(false);
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') toggleLangMenu(false);
+    });
+
+    let toastTimer;
+    function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1900);
+    }
+
+    function fallbackCopyText(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none;';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+    }
+
+    async function writeClipboard(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+            try {
+                await navigator.clipboard.writeText(text);
+                return true;
+            } catch (e) {
+                return fallbackCopyText(text);
+            }
+        }
+        return fallbackCopyText(text);
+    }
+
+    function flashCopyButton(btn) {
+        if (!btn || btn.dataset.busy === '1') return;
+        btn.dataset.busy = '1';
+        const original = btn.innerHTML;
+        btn.innerHTML = `${CHECK_SVG}<span class="copy-label">${escapeHtml(t().copied)}</span>`;
+        btn.classList.add('copied');
+        setTimeout(() => {
+            btn.innerHTML = original;
+            btn.classList.remove('copied');
+            btn.dataset.busy = '0';
+        }, 1400);
+    }
+
+    rowsContainer.addEventListener('click', async (e) => {
+        const btn = e.target.closest('.copy-btn');
+        if (!btn) return;
+        const ok = await writeClipboard(btn.dataset.copy || '');
+        if (ok) {
+            showToast(t().copiedToast);
+            flashCopyButton(btn);
+        } else {
+            showToast(t().copyFailed);
+        }
+    });
+
+    copyAllBtn.addEventListener('click', async () => {
+        if (!currentBankKey) return;
+        const data = bankData[currentBankKey];
+        if (!data || data.unavailable) return;
+        const ok = await writeClipboard(buildShareText(data));
+        if (ok) {
+            showToast(t().copiedAllToast);
+            copyAllBtn.classList.add('copied');
+            copyAllLabel.textContent = t().copied;
+            setTimeout(() => {
+                copyAllBtn.classList.remove('copied');
+                copyAllLabel.textContent = t().copyAll;
+            }, 1400);
+        } else {
+            showToast(t().copyFailed);
+        }
+    });
+
+    shareBtn.addEventListener('click', async () => {
+        if (!currentBankKey) return;
+        const data = bankData[currentBankKey];
+        if (!data || data.unavailable) return;
+        const text = buildShareText(data);
+        if (navigator.share) {
+            try {
+                await navigator.share({ title: data.name, text });
+                showToast(t().sharedToast);
+                return;
+            } catch (e) {
+                if (e && e.name === 'AbortError') return;
+            }
+        }
+        const ok = await writeClipboard(text);
+        showToast(ok ? t().copiedAllToast : t().copyFailed);
+    });
+
+    applyTheme(currentTheme);
+    history.replaceState({ view: 'home' }, '', location.pathname + location.search);
+    if (location.hash && bankData[location.hash.slice(1)]) {
+        history.pushState({ view: 'details', bank: location.hash.slice(1) }, '', location.hash);
+    }
+    applyTranslations();
+    render();
+})();
+</script>
+</body>
+</html>
